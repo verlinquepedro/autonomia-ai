@@ -139,5 +139,26 @@ function addMessage(text,type){
  messages.scrollTop=messages.scrollHeight;
 }
 </script>
+ <script>
+const API_URL = "https://autonomia-ai-server.verlinquep.workers.dev/";
+
+async function enviarParaIA(mensagem) {
+  const resposta = await fetch(API_URL, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ message: mensagem })
+  });
+
+  const dados = await resposta.json();
+
+  if (!resposta.ok) {
+    throw new Error(dados.error || "Erro ao consultar a IA.");
+  }
+
+  return dados.answer;
+}
+</script>
 </body>
 </html>
