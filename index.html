@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUTONOMIA AI | Sua empresa no automático</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #080b14;
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      max-width: 1150px;
+      margin: auto;
+      padding: 25px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { font-size: 23px; font-weight: bold; }
+    .logo span { color: #6c63ff; }
+    nav a {
+      color: #c6c8d4;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 14px;
+    }
+    .hero {
+      max-width: 1050px;
+      margin: auto;
+      padding: 100px 22px 85px;
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      color: #aaa5ff;
+      border: 1px solid #37316f;
+      background: #17152e;
+      padding: 7px 15px;
+      border-radius: 30px;
+      font-size: 13px;
+      margin-bottom: 25px;
+    }
+    h1 {
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.1;
+      letter-spacing: -2px;
+      margin-bottom: 25px;
+    }
+    h1 span { color: #8178ff; }
+    .hero p {
+      color: #a8adbd;
+      max-width: 650px;
+      margin: 0 auto 32px;
+      font-size: 18px;
+    }
+    .btn {
+      display: inline-block;
+      background: #6c63ff;
+      color: white;
+      padding: 14px 25px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn:hover { background: #554be8; }
+    .section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 65px 22px;
+      text-align: center;
+    }
+    .section h2 { font-size: 34px; margin-bottom: 12px; }
+    .subtitle { color: #a8adbd; margin-bottom: 35px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+      text-align: left;
+    }
+    .card {
+      background: #111625;
+      border: 1px solid #242c40;
+      border-radius: 14px;
+      padding: 25px;
+    }
+    .card .emoji { font-size: 30px; }
+    .card h3 { margin: 13px 0 8px; }
+    .card p { color: #a8adbd; font-size: 14px; }
+    .final {
+      margin: 50px auto 80px;
+      max-width: 1000px;
+      padding: 55px 25px;
+      text-align: center;
+      background: linear-gradient(135deg, #171638, #111c35);
+      border: 1px solid #34345d;
+      border-radius: 18px;
+    }
+    .final p { color: #b8bbca; margin: 12px 0 25px; }
+    footer {
+      border-top: 1px solid #22283a;
+      padding: 25px;
+      text-align: center;
+      color: #858b9c;
+      font-size: 13px;
+    }
+    @media (max-width: 600px) {
+      nav { display: none; }
+      .hero { padding-top: 70px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">AUTONOMIA<span> AI</span></div>
+    <nav>
+      <a href="#solucoes">Soluções</a>
+      <a href="#sobre">Como funciona</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="tag">INTELIGÊNCIA ARTIFICIAL PARA NEGÓCIOS</div>
+      <h1>Sua empresa trabalhando<br><span>mesmo quando você não está.</span></h1>
+      <p>
+        Conheça os assistentes de inteligência artificial que ajudam
+        sua empresa a atender clientes, responder dúvidas e conquistar
+        novas oportunidades.
+      </p>
+      <a class="btn" href="#solucoes">Conhecer soluções</a>
+    </section>
+
+    <section class="section" id="solucoes">
+      <h2>Seus novos funcionários digitais</h2>
+      <p class="subtitle">Tecnologia para simplificar o trabalho da sua empresa.</p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="emoji">💬</div>
+          <h3>Atendimento com IA</h3>
+          <p>Ajude seus clientes a encontrar respostas sem precisar esperar por um atendente.</p>
+        </article>
+
+        <article class="card">
+          <div class="emoji">📅</div>
+          <h3>Agendamentos</h3>
+          <p>Facilite o agendamento de horários e a organização dos atendimentos.</p>
+        </article>
+
+        <article class="card">
+          <div class="emoji">🚀</div>
+          <h3>Assistente de vendas</h3>
+          <p>Responda interessados, apresente produtos e ajude a acompanhar oportunidades.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <h2>Mais tempo para crescer</h2>
+      <p class="subtitle">
+        A AUTONOMIA AI quer tornar a inteligência artificial acessível
+        para empresas de todos os tamanhos.
+      </p>
+    </section>
+
+    <section class="final">
+      <h2>O futuro da sua empresa começa aqui.</h2>
+      <p>Estamos preparando nossas primeiras soluções de IA.</p>
+      <a class="btn" href="mailto:contato@autonomiaai.com">Entre em contato</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 AUTONOMIA AI. Todos os direitos reservados.
+  </footer>
+</body>
+</html>
