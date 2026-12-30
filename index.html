@@ -112,24 +112,23 @@ const form=document.getElementById("chatform");
 const input=document.getElementById("message");
 const messages=document.getElementById("messages");
 
-form.addEventListener("submit",function(e){
- e.preventDefault();
- const question=input.value.trim();
- if(!question)return;
- addMessage(question,"client");
- input.value="";
- let answer="Posso ajudar com informações sobre nossos serviços, preços e horários. O que você gostaria de saber?";
- const q=question.toLowerCase();
- if(q.includes("preço")||q.includes("valor")||q.includes("custa")){
-  answer="Esta barbearia ainda precisa cadastrar os preços dos serviços. Um atendente poderá informar os valores.";
- }else if(q.includes("horário")||q.includes("agendar")||q.includes("marcar")){
-  answer="Claro! 😊 Qual dia e horário você gostaria de solicitar? Esta demonstração não confirma reservas reais.";
- }else if(q.includes("serviço")||q.includes("corte")||q.includes("barba")){
-  answer="A barbearia pode cadastrar corte, barba e combo. Consulte a equipe para confirmar os serviços disponíveis.";
- }else if(q.includes("oi")||q.includes("olá")||q.includes("bom dia")){
-  answer="Olá! 😊 Seja bem-vindo! Como posso ajudar você hoje?";
- }
- setTimeout(()=>addMessage(answer,"bot"),450);
+form.addEventListener("submit", async function(e) {
+  e.preventDefault();
+
+  const question = input.value.trim();
+  if (!question) return;
+
+  addMessage(question, "client");
+  input.value = "";
+
+  const loading = addMessage("Estou pensando...", "bot");
+
+  try {
+    const answer = await enviarParaIA(question);
+    loading.textContent = answer;
+  } catch (error) {
+    loading.textContent = "Não consegui responder agora. Tente novamente.";
+  }
 });
 function addMessage(text,type){
  const div=document.createElement("div");
@@ -137,6 +136,7 @@ function addMessage(text,type){
  div.textContent=text;
  messages.appendChild(div);
  messages.scrollTop=messages.scrollHeight;
+return div;
 }
 </script>
  <script>
