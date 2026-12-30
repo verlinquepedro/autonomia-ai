@@ -127,7 +127,7 @@ form.addEventListener("submit", async function(e) {
     const answer = await enviarParaIA(question);
     loading.textContent = answer;
   } catch (error) {
-    loading.textContent = "Não consegui responder agora. Tente novamente.";
+    loading.textContent = error.message;
   }
 });
 function addMessage(text,type){
